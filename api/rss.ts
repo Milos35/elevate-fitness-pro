@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "outdoor-workout-dubai",
+    title: "Outdoor Workout in Dubai: A 22-Minute Winter Plan for Busy Parents",
+    excerpt: "Winter is here and the parks and beach tracks are full again. A Dubai coach and dad of two shares a 22-minute outdoor workout for the park or beach, the best times to train outside and a simple weekly plan for busy parents.",
+    publishedAt: "2026-11-29",
+  },
+  {
     slug: "posture-exercises-for-kids",
     title: "Posture Exercises for Kids: A Coach Dad's 10-Minute Plan for Ages 8 to 12",
     excerpt: "Kids aged 8 to 12 sit at school, in the car, for homework and with screens. A coach and dad of two shares a 10-minute posture routine for kids at home, good sitting habits and sports that help, with no equipment.",
