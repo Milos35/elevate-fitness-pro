@@ -40,11 +40,13 @@ import { backWorkoutForMenOver40Post } from "./back-workout-for-men-over-40";
 import { doesStressCauseWeightGainPost } from "./does-stress-cause-weight-gain";
 import { postureExercisesForKidsPost } from "./posture-exercises-for-kids";
 import { outdoorWorkoutDubaiPost } from "./outdoor-workout-dubai";
+import { chestWorkoutForMenOver40Post } from "./chest-workout-for-men-over-40";
 import type { BlogBlock, BlogPost } from "./types";
 
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  chestWorkoutForMenOver40Post,
   outdoorWorkoutDubaiPost,
   postureExercisesForKidsPost,
   doesStressCauseWeightGainPost,

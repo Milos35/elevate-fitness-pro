@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "chest-workout-for-men-over-40",
+    title: "Chest Workout for Men Over 40: Build a Strong Chest Without Shoulder Pain",
+    excerpt: "Bench press leaving your shoulders sore? A coach with 15 years of experience shares a chest workout for men over 40: a 2-minute warm-up, the 5 best exercises, sets and reps, a home version with dumbbells and safer bench press rules.",
+    publishedAt: "2026-11-30",
+  },
+  {
     slug: "outdoor-workout-dubai",
     title: "Outdoor Workout in Dubai: A 22-Minute Winter Plan for Busy Parents",
     excerpt: "Winter is here and the parks and beach tracks are full again. A Dubai coach and dad of two shares a 22-minute outdoor workout for the park or beach, the best times to train outside and a simple weekly plan for busy parents.",
