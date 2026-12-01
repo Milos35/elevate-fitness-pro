@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "perimenopause-weight-gain",
+    title: "Perimenopause Weight Gain: What Actually Helps Busy Women Over 40",
+    excerpt: "Eating the same but the scale keeps going up? A coach with 15 years of experience explains perimenopause weight gain in plain words and the 5 simple habits that help busy women over 40: strength training, protein, walking, sleep and less stress.",
+    publishedAt: "2026-12-01",
+  },
+  {
     slug: "chest-workout-for-men-over-40",
     title: "Chest Workout for Men Over 40: Build a Strong Chest Without Shoulder Pain",
     excerpt: "Bench press leaving your shoulders sore? A coach with 15 years of experience shares a chest workout for men over 40: a 2-minute warm-up, the 5 best exercises, sets and reps, a home version with dumbbells and safer bench press rules.",
