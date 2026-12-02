@@ -42,11 +42,13 @@ import { postureExercisesForKidsPost } from "./posture-exercises-for-kids";
 import { outdoorWorkoutDubaiPost } from "./outdoor-workout-dubai";
 import { chestWorkoutForMenOver40Post } from "./chest-workout-for-men-over-40";
 import { perimenopauseWeightGainPost } from "./perimenopause-weight-gain";
+import { howToAvoidHolidayWeightGainPost } from "./how-to-avoid-holiday-weight-gain";
 import type { BlogBlock, BlogPost } from "./types";
 
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  howToAvoidHolidayWeightGainPost,
   perimenopauseWeightGainPost,
   chestWorkoutForMenOver40Post,
   outdoorWorkoutDubaiPost,

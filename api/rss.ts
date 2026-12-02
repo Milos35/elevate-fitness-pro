@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "how-to-avoid-holiday-weight-gain",
+    title: "How to Avoid Holiday Weight Gain: A Simple Plan for Busy Parents",
+    excerpt: "Parties, school holidays, flights home and New Year's Eve. A Dubai coach and dad of two shares how to avoid holiday weight gain with 7 simple rules, a 22-minute workout you can do anywhere and a realistic goal for December.",
+    publishedAt: "2026-12-02",
+  },
+  {
     slug: "perimenopause-weight-gain",
     title: "Perimenopause Weight Gain: What Actually Helps Busy Women Over 40",
     excerpt: "Eating the same but the scale keeps going up? A coach with 15 years of experience explains perimenopause weight gain in plain words and the 5 simple habits that help busy women over 40: strength training, protein, walking, sleep and less stress.",
