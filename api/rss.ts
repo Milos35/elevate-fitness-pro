@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "coffee-before-workout",
+    title: "Coffee Before Workout: Does It Help, and How Much Is Enough?",
+    excerpt: "Is coffee before a workout a good idea? A coach with 15 years of experience explains when to drink it, how much is enough, coffee vs pre-workout, and why caffeine timing matters for your sleep.",
+    publishedAt: "2026-12-03",
+  },
+  {
     slug: "how-to-avoid-holiday-weight-gain",
     title: "How to Avoid Holiday Weight Gain: A Simple Plan for Busy Parents",
     excerpt: "Parties, school holidays, flights home and New Year's Eve. A Dubai coach and dad of two shares how to avoid holiday weight gain with 7 simple rules, a 22-minute workout you can do anywhere and a realistic goal for December.",
