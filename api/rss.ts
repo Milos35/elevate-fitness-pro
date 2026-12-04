@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "how-to-start-working-out-at-40",
+    title: "How to Start Working Out at 40: A Beginner Plan for Busy Parents",
+    excerpt: "Never trained, or stopped ten years ago? A coach with 15 years of experience explains how to start working out at 40: 5 simple rules, a 4-week beginner plan of about 22 minutes, what to eat and the mistakes that make beginners quit.",
+    publishedAt: "2026-12-04",
+  },
+  {
     slug: "coffee-before-workout",
     title: "Coffee Before Workout: Does It Help, and How Much Is Enough?",
     excerpt: "Is coffee before a workout a good idea? A coach with 15 years of experience explains when to drink it, how much is enough, coffee vs pre-workout, and why caffeine timing matters for your sleep.",
