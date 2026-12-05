@@ -45,11 +45,13 @@ import { perimenopauseWeightGainPost } from "./perimenopause-weight-gain";
 import { howToAvoidHolidayWeightGainPost } from "./how-to-avoid-holiday-weight-gain";
 import { coffeeBeforeWorkoutPost } from "./coffee-before-workout";
 import { howToStartWorkingOutAt40Post } from "./how-to-start-working-out-at-40";
+import { strengthTrainingForTeenagersPost } from "./strength-training-for-teenagers";
 import type { BlogBlock, BlogPost } from "./types";
 
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  strengthTrainingForTeenagersPost,
   howToStartWorkingOutAt40Post,
   coffeeBeforeWorkoutPost,
   howToAvoidHolidayWeightGainPost,

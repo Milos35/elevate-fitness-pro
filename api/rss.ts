@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "strength-training-for-teenagers",
+    title: "Strength Training for Teenagers: A Coach Dad's Safe Starter Plan for Ages 13 to 17",
+    excerpt: "Your teen wants to go to the gym, or barely moves all week? A coach and dad of two explains strength training for teenagers aged 13 to 17: safety rules, a simple 3-day plan, what to check at a Dubai gym and how to train together.",
+    publishedAt: "2026-12-05",
+  },
+  {
     slug: "how-to-start-working-out-at-40",
     title: "How to Start Working Out at 40: A Beginner Plan for Busy Parents",
     excerpt: "Never trained, or stopped ten years ago? A coach with 15 years of experience explains how to start working out at 40: 5 simple rules, a 4-week beginner plan of about 22 minutes, what to eat and the mistakes that make beginners quit.",
