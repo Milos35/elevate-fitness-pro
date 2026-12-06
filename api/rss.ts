@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "personal-trainer-over-40-dubai",
+    title: "Personal Trainer Over 40 in Dubai: What Good Coaching Looks Like After 40",
+    excerpt: "Looking for a personal trainer over 40 in Dubai? A coach with 15 years of experience explains what good coaching after 40 looks like, a simple weekly structure, the local reality of training in Dubai and the questions to ask before you start.",
+    publishedAt: "2026-12-06",
+  },
+  {
     slug: "strength-training-for-teenagers",
     title: "Strength Training for Teenagers: A Coach Dad's Safe Starter Plan for Ages 13 to 17",
     excerpt: "Your teen wants to go to the gym, or barely moves all week? A coach and dad of two explains strength training for teenagers aged 13 to 17: safety rules, a simple 3-day plan, what to check at a Dubai gym and how to train together.",
