@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "high-protein-breakfast-ideas",
+    title: "High Protein Breakfast Ideas for Busy Parents: 10 Options in 5 Minutes",
+    excerpt: "Coffee in the car is not breakfast. A coach and dad of two shares 10 high protein breakfast ideas that take 5 minutes or less, how much protein breakfast should have, options without eggs and on the go, and the mistakes busy parents make.",
+    publishedAt: "2026-12-07",
+  },
+  {
     slug: "personal-trainer-over-40-dubai",
     title: "Personal Trainer Over 40 in Dubai: What Good Coaching Looks Like After 40",
     excerpt: "Looking for a personal trainer over 40 in Dubai? A coach with 15 years of experience explains what good coaching after 40 looks like, a simple weekly structure, the local reality of training in Dubai and the questions to ask before you start.",
