@@ -183,6 +183,15 @@ const PricingPage = () => {
                 <ArrowRight className="icon-directional ms-1 h-4 w-4" aria-hidden />
               </Link>
             </Button>
+            <a
+              href={CALENDLY_FREE_CALL_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-3 inline-flex items-center justify-center gap-2 text-sm font-semibold text-primary underline-offset-4 hover:underline"
+            >
+              <PhoneCall className="h-4 w-4" aria-hidden />
+              {t("plans.coachedCallLink")}
+            </a>
             <ul className="mt-6 space-y-3 border-t border-border/50 pt-6 text-sm">
               {tiers.coached.benefits.map((x) => (
                 <li key={x} className="flex gap-3">

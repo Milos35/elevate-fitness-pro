@@ -13,6 +13,7 @@ import { usePublishedSiteCms } from "@/hooks/usePublishedSiteCms";
 import { resolveCoachingCms } from "@/lib/siteCms";
 import { parseCoachingPlanParam } from "@/lib/coachingPlan";
 import { trackLead } from "@/lib/metaPixel";
+import { CALENDLY_FREE_CALL_URL } from "@/lib/pricing";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { cn } from "@/lib/utils";
@@ -191,6 +192,19 @@ export default function CoachingApplyPage() {
             </div>
           )}
         </div>
+
+        <p className="mb-8 rounded-lg border border-border bg-card/50 p-4 text-sm text-muted-foreground">
+          {t("talkFirst.prefix")}
+          <a
+            href={CALENDLY_FREE_CALL_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-primary underline-offset-4 hover:underline"
+          >
+            {t("talkFirst.link")}
+          </a>
+          {t("talkFirst.suffix")}
+        </p>
 
         <form onSubmit={onSubmit} className="flex flex-col gap-7">
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">

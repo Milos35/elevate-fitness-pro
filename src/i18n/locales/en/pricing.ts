@@ -63,6 +63,7 @@ export default {
     checkoutNote: "Secure Stripe checkout · card, Apple Pay, Google Pay · no account needed, your app login arrives by email",
     seeAll: "Everything in the app",
     coachedCta: "Apply for coaching",
+    coachedCallLink: "Not sure? Book a free 15-min call",
     eliteCta: "Apply for 1:1",
     perMonth: "/month",
     coachedNote: "Most clients start here",

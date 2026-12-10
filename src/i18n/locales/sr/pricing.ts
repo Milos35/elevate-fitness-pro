@@ -63,6 +63,7 @@ export default {
     checkoutNote: "Sigurno plaćanje preko Stripe-a · kartica, Apple Pay, Google Pay · bez pravljenja naloga, login za aplikaciju stiže na email",
     seeAll: "Sve u aplikaciji",
     coachedCta: "Prijavi se za coaching",
+    coachedCallLink: "Nisi siguran? Zakaži besplatan poziv od 15 min",
     eliteCta: "Prijavi se za 1:1",
     perMonth: "/mesečno",
     coachedNote: "Većina klijenata počinje ovde",
