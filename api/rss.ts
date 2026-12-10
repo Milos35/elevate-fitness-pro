@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "bodybuilding-tips-for-busy-dads",
+    title: "What Bodybuilding Taught Me That Busy Dads Can Actually Use",
+    excerpt: "A former Serbian bodybuilding champion and 3rd place at Mr. Universe shares 7 lessons from the stage that work for busy dads over 35: progressive overload, simple food rules, recovery and consistency, without living in the gym.",
+    publishedAt: "2026-12-10",
+  },
+  {
     slug: "high-protein-breakfast-ideas",
     title: "High Protein Breakfast Ideas for Busy Parents: 10 Options in 5 Minutes",
     excerpt: "Coffee in the car is not breakfast. A coach and dad of two shares 10 high protein breakfast ideas that take 5 minutes or less, how much protein breakfast should have, options without eggs and on the go, and the mistakes busy parents make.",

@@ -48,11 +48,13 @@ import { howToStartWorkingOutAt40Post } from "./how-to-start-working-out-at-40";
 import { strengthTrainingForTeenagersPost } from "./strength-training-for-teenagers";
 import { personalTrainerOver40DubaiPost } from "./personal-trainer-over-40-dubai";
 import { highProteinBreakfastIdeasPost } from "./high-protein-breakfast-ideas";
+import { bodybuildingTipsForBusyDadsPost } from "./bodybuilding-tips-for-busy-dads";
 import type { BlogBlock, BlogPost } from "./types";
 
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  bodybuildingTipsForBusyDadsPost,
   highProteinBreakfastIdeasPost,
   personalTrainerOver40DubaiPost,
   strengthTrainingForTeenagersPost,
