@@ -4,6 +4,8 @@ import { useTranslation } from "react-i18next";
 import { ArrowLeft, ArrowRight, Clock, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { BlogArticleBody } from "@/components/blog/BlogArticleBody";
+import { BlogLeadMagnet } from "@/components/blog/BlogLeadMagnet";
+import { CALENDLY_FREE_CALL_URL } from "@/lib/pricing";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { getBlogPostBySlug, hasLocalizedBlogBody, type BlogBlock } from "@/data/blog";
 import { SUPPORTED_LANGUAGES } from "@/i18n/constants";
@@ -126,6 +128,8 @@ const BlogPostPage = () => {
         </div>
       </section>
 
+      <BlogLeadMagnet source={post.slug} />
+
       {otherPosts.length > 0 && (
         <section className="border-t border-border px-6 py-12 md:py-16">
           <div className="container mx-auto max-w-3xl">
@@ -162,6 +166,11 @@ const BlogPostPage = () => {
             </Button>
             <Button asChild variant="outline" className="h-12 rounded-lg border-border px-8 text-base font-semibold">
               <Link to={to("/coaching-apply?plan=coached-strong-90#apply")}>{tCommon("cta.startCoaching")}</Link>
+            </Button>
+            <Button asChild variant="ghost" className="h-12 rounded-lg px-6 text-base font-semibold text-primary">
+              <a href={CALENDLY_FREE_CALL_URL} target="_blank" rel="noopener noreferrer">
+                {t("post.bookCall")}
+              </a>
             </Button>
           </div>
         </div>

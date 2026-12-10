@@ -14,6 +14,11 @@ export default {
     body:
       "Radim sa ograničenim brojem klijenata istovremeno da svakom mogu posvetiti pažnju koju zaslužuje. Popunite ovu kratku prijavu i javiću vam se u roku od 24 sata.",
   },
+  talkFirst: {
+    prefix: "Još nisi siguran? ",
+    link: "Zakaži besplatan poziv od 15 minuta",
+    suffix: " pa da vidimo da li coaching odgovara tvojoj nedelji.",
+  },
   planPicker: {
     applyingFor: "Prijavljujete se za",
     monthlyBilling: "Mesečna naplata · ograničen broj mesta.",

@@ -14,6 +14,11 @@ export default {
     body:
       "I work with a limited number of clients at a time so I can give each person the attention they deserve. Fill out this short application and I'll get back to you within 24 hours.",
   },
+  talkFirst: {
+    prefix: "Not sure yet? ",
+    link: "Book a free 15-minute call",
+    suffix: " and we'll see if coaching fits your week.",
+  },
   planPicker: {
     applyingFor: "You're applying for",
     monthlyBilling: "Monthly billing · limited spots.",
