@@ -14,6 +14,7 @@ import { PageMeta } from "@/components/seo/PageMeta";
 import { HOME_SOCIAL } from "@/seo/siteMeta";
 import { HandbooksLeadSection } from "@/components/HandbooksLeadSection";
 import { AppShowcaseSection } from "@/components/AppShowcaseSection";
+import { NewYearOfferCard } from "@/components/NewYearOfferCard";
 import { TransformationsGallery } from "@/components/TransformationsGallery";
 import { GoogleReviews } from "@/components/GoogleReviews";
 import { GOOGLE_REVIEWS } from "@/data/googleReviews";
@@ -308,6 +309,8 @@ const HomePage = () => {
           </div>
         </div>
       </section>
+
+      <NewYearOfferCard className="py-10" />
 
       <AppShowcaseSection />
 

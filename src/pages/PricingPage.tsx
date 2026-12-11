@@ -17,6 +17,7 @@ import { resolvePricingCms } from "@/lib/siteCms";
 import { CALENDLY_FREE_CALL_URL } from "@/lib/pricing";
 import { usePublishedHomepageCms } from "@/hooks/usePublishedHomepageCms";
 import { resolveHomepageTiers } from "@/lib/homepageCms";
+import { NewYearOfferCard } from "@/components/NewYearOfferCard";
 import { useAppLocale } from "@/hooks/useAppLocale";
 import { GoogleReviews } from "@/components/GoogleReviews";
 
@@ -162,6 +163,8 @@ const PricingPage = () => {
           </div>
         </div>
       </section>
+
+      <NewYearOfferCard className="pb-10" />
 
       <section id="plans" className="px-3 pb-16 sm:px-4 md:pb-24">
         <div className="container mx-auto grid max-w-6xl grid-cols-1 gap-5 md:grid-cols-3">

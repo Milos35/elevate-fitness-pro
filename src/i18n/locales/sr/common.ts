@@ -73,4 +73,13 @@ export default {
     message: "Ups! Stranica nije pronađena",
     returnHome: "Nazad na početnu",
   },
+  newYearOffer: {
+    eyebrow: "Novogodišnja ponuda",
+    title: "Kreni 2027. jako: {{percent}}% popusta na prvi mesec coachinga",
+    body: "Coached Strong 90 sa mnom: 3 kratka treninga nedeljno, protein u svakom obroku, bez brojanja kalorija i nedeljni check-in. Samo {{spots}} mesta za januarski start.",
+    deadline: "Ponuda traje do 7. januara 2027.",
+    cta: "Rezerviši mesto",
+    call: "Prvo razgovarajmo (besplatan poziv)",
+    applied: "Novogodišnja ponuda je primenjena: {{percent}}% popusta na prvi mesec. Potvrdiću ti mesto kad pročitam prijavu.",
+  },
 } as const;

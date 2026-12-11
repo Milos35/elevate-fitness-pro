@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, Clock, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { BlogArticleBody } from "@/components/blog/BlogArticleBody";
 import { BlogLeadMagnet } from "@/components/blog/BlogLeadMagnet";
+import { NewYearOfferCard } from "@/components/NewYearOfferCard";
 import { CALENDLY_FREE_CALL_URL } from "@/lib/pricing";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { getBlogPostBySlug, hasLocalizedBlogBody, type BlogBlock } from "@/data/blog";
@@ -127,6 +128,8 @@ const BlogPostPage = () => {
           <BlogArticleBody blocks={articleBlocks} />
         </div>
       </section>
+
+      <NewYearOfferCard className="pb-12" />
 
       <BlogLeadMagnet source={post.slug} />
 

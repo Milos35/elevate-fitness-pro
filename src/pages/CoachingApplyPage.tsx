@@ -14,6 +14,7 @@ import { resolveCoachingCms } from "@/lib/siteCms";
 import { parseCoachingPlanParam } from "@/lib/coachingPlan";
 import { trackLead } from "@/lib/metaPixel";
 import { CALENDLY_FREE_CALL_URL } from "@/lib/pricing";
+import { NEW_YEAR_PROMO, isNewYearPromoActive } from "@/lib/promo";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { cn } from "@/lib/utils";
@@ -31,6 +32,8 @@ export default function CoachingApplyPage() {
   const content = resolveCoachingCms(coachingCms ?? null, t);
   const [searchParams] = useSearchParams();
   const coachingPlanSlug = useMemo(() => parseCoachingPlanParam(searchParams.get("plan")), [searchParams]);
+  const newYearOffer = searchParams.get("offer") === NEW_YEAR_PROMO.id && isNewYearPromoActive();
+  const { t: tCommon } = useTranslation("common");
   const coachingPlanDisplay = useMemo(() => {
     if (!coachingPlanSlug) return null;
     const planKey = coachingPlanSlug === "coached-strong-90" ? "coachedStrong90" : "privateTransformation";
@@ -87,6 +90,7 @@ export default function CoachingApplyPage() {
           anythingElse,
           coachingPlan: coachingPlanSlug ?? "",
           coachingPlanLabel: coachingPlanDisplay?.emailLabel ?? "",
+          offer: newYearOffer ? NEW_YEAR_PROMO.code : "",
         }),
       });
       const ct = r.headers.get("content-type") ?? "";
@@ -193,6 +197,11 @@ export default function CoachingApplyPage() {
           )}
         </div>
 
+        {newYearOffer ? (
+          <p className="mb-4 rounded-lg border-2 border-primary/50 bg-primary/10 p-4 text-sm font-semibold text-foreground">
+            {tCommon("newYearOffer.applied", { percent: NEW_YEAR_PROMO.discountPercent })}
+          </p>
+        ) : null}
         <p className="mb-8 rounded-lg border border-border bg-card/50 p-4 text-sm text-muted-foreground">
           {t("talkFirst.prefix")}
           <a
