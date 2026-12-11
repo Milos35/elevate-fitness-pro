@@ -49,11 +49,13 @@ import { strengthTrainingForTeenagersPost } from "./strength-training-for-teenag
 import { personalTrainerOver40DubaiPost } from "./personal-trainer-over-40-dubai";
 import { highProteinBreakfastIdeasPost } from "./high-protein-breakfast-ideas";
 import { bodybuildingTipsForBusyDadsPost } from "./bodybuilding-tips-for-busy-dads";
+import { legWorkoutForMenOver40Post } from "./leg-workout-for-men-over-40";
 import type { BlogBlock, BlogPost } from "./types";
 
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  legWorkoutForMenOver40Post,
   bodybuildingTipsForBusyDadsPost,
   highProteinBreakfastIdeasPost,
   personalTrainerOver40DubaiPost,

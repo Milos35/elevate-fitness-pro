@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "leg-workout-for-men-over-40",
+    title: "Leg Workout for Men Over 40: Strong Legs Without Wrecked Knees",
+    excerpt: "A simple leg workout for men over 40: a 3-minute warm-up, the 5 best knee-friendly exercises, sets and reps that fit a 22-minute session, and the form rules I give busy clients.",
+    publishedAt: "2026-12-11",
+  },
+  {
     slug: "bodybuilding-tips-for-busy-dads",
     title: "What Bodybuilding Taught Me That Busy Dads Can Actually Use",
     excerpt: "A former Serbian bodybuilding champion and 3rd place at Mr. Universe shares 7 lessons from the stage that work for busy dads over 35: progressive overload, simple food rules, recovery and consistency, without living in the gym.",
