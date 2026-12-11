@@ -73,4 +73,13 @@ export default {
     message: "Oops! Page not found",
     returnHome: "Return to Home",
   },
+  newYearOffer: {
+    eyebrow: "New Year offer",
+    title: "Start 2027 strong: {{percent}}% off your first month of coaching",
+    body: "Coached Strong 90 with me: 3 short workouts a week, protein in every meal, no calorie counting and a weekly check-in. Only {{spots}} spots for the January start.",
+    deadline: "Offer ends 7 January 2027.",
+    cta: "Claim my spot",
+    call: "Talk to me first (free call)",
+    applied: "New Year offer applied: {{percent}}% off your first month. I'll confirm your spot after I read your application.",
+  },
 } as const;

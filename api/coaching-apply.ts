@@ -22,6 +22,8 @@ type ApplyPayload = {
   coachingPlan?: string;
   /** Localized plan label from client (EUR or AED display) */
   coachingPlanLabel?: string;
+  /** Promo code from the apply link, e.g. NEWYEAR20 */
+  offer?: string;
 };
 
 const COACHING_PLAN_LABEL: Record<string, string> = {
@@ -178,6 +180,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   const anythingElse = trimMax(raw.anythingElse, 8000);
   const coachingPlanSlug = trimMax(raw.coachingPlan, 80);
   const planHuman = coachingPlanHuman(coachingPlanSlug, raw.coachingPlanLabel);
+  const offerCode = trimMax(raw.offer, 40).replace(/[^A-Za-z0-9_-]/g, "");
 
   const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
@@ -202,6 +205,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 <table style="border-collapse:collapse;width:100%;max-width:640px;">
 <tbody>
 ${row("Coaching plan", planHuman)}
+${offerCode ? row("Offer", offerCode === "NEWYEAR20" ? "NEWYEAR20 — New Year offer, 20% off first month (apply manually)" : offerCode) : ""}
 ${row("Name", `${firstName} ${lastName}`)}
 ${row("Email", email)}
 ${whatsapp ? row("WhatsApp", whatsapp) : ""}
@@ -238,7 +242,7 @@ ${anythingElse ? row("Anything else", anythingElse) : ""}
       apiKey,
       from: fromEmail,
       to: [notifyEmail],
-      subject: `New coaching application (${planHuman}): ${firstName} ${lastName}`,
+      subject: `New coaching application (${planHuman})${offerCode ? ` [${offerCode}]` : ""}: ${firstName} ${lastName}`,
       html: coachHtml,
       replyTo: email,
     });
