@@ -1,3 +1,4 @@
+import { bestSportsForKidsPost } from "./best-sports-for-kids";
 import { creatineAfter40Post } from "./creatine-after-40";
 import { dadBodPost } from "./dad-bod";
 import { deadliftSafelyAfter40Post } from "./how-to-deadlift-safely-after-40";
@@ -55,6 +56,7 @@ import type { BlogBlock, BlogPost } from "./types";
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  bestSportsForKidsPost,
   legWorkoutForMenOver40Post,
   bodybuildingTipsForBusyDadsPost,
   highProteinBreakfastIdeasPost,

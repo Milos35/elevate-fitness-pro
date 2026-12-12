@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "best-sports-for-kids",
+    title: "Best Sports for Kids Ages 4 to 7: A Coach Dad's Guide to Choosing a First Sport",
+    excerpt: "The best sports for kids aged 4 to 7 build balance, coordination and confidence, not trophies. A coach and dad of two explains what to look for, which sports fit this age, and how to keep young kids moving in Dubai and anywhere else.",
+    publishedAt: "2026-12-12",
+  },
+  {
     slug: "leg-workout-for-men-over-40",
     title: "Leg Workout for Men Over 40: Strong Legs Without Wrecked Knees",
     excerpt: "A simple leg workout for men over 40: a 3-minute warm-up, the 5 best knee-friendly exercises, sets and reps that fit a 22-minute session, and the form rules I give busy clients.",
