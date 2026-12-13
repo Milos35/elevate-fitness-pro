@@ -58,6 +58,12 @@ const autoPosts: Post[] = [
     publishedAt: "2026-12-13",
   },
   {
+    slug: "full-body-dumbbell-workout-at-home",
+    title: "Full Body Dumbbell Workout at Home: A 22-Minute Plan for Busy Parents Over 35",
+    excerpt: "A full body dumbbell workout at home you can finish in about 22 minutes: two workouts, sets and reps, which dumbbells to buy, and how to keep progressing with just one pair of weights.",
+    publishedAt: "2026-12-13",
+  },
+  {
     slug: "best-sports-for-kids",
     title: "Best Sports for Kids Ages 4 to 7: A Coach Dad's Guide to Choosing a First Sport",
     excerpt: "The best sports for kids aged 4 to 7 build balance, coordination and confidence, not trophies. A coach and dad of two explains what to look for, which sports fit this age, and how to keep young kids moving in Dubai and anywhere else.",

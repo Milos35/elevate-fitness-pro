@@ -1,3 +1,4 @@
+import { fullBodyDumbbellWorkoutAtHomePost } from "./full-body-dumbbell-workout-at-home";
 import { bestSportsForKidsPost } from "./best-sports-for-kids";
 import { newYearFitnessPlanPost } from "./new-year-fitness-plan";
 import { creatineAfter40Post } from "./creatine-after-40";
@@ -58,6 +59,7 @@ export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
   newYearFitnessPlanPost,
+  fullBodyDumbbellWorkoutAtHomePost,
   bestSportsForKidsPost,
   legWorkoutForMenOver40Post,
   bodybuildingTipsForBusyDadsPost,
