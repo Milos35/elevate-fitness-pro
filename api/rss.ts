@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "new-year-fitness-plan",
+    title: "New Year Fitness Plan for Busy Parents: How to Start Strong and Still Be Training in March",
+    excerpt: "Most New Year fitness plans are over by February. A coach with 15 years of experience and a dad of two shares a realistic 4-week plan for busy parents: 3 short workouts a week, simple food rules and how to survive the weeks that go wrong.",
+    publishedAt: "2026-12-13",
+  },
+  {
     slug: "best-sports-for-kids",
     title: "Best Sports for Kids Ages 4 to 7: A Coach Dad's Guide to Choosing a First Sport",
     excerpt: "The best sports for kids aged 4 to 7 build balance, coordination and confidence, not trophies. A coach and dad of two explains what to look for, which sports fit this age, and how to keep young kids moving in Dubai and anywhere else.",
