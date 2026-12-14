@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "how-to-lose-weight-after-50",
+    title: "How to Lose Weight After 50: A Coach's Simple Plan That Protects Your Muscle",
+    excerpt: "How to lose weight after 50 without crash diets or endless cardio: why it feels harder, the 3 short strength workouts a week that matter most, protein in every meal, and a real client who went from 110 kg to 78 kg at almost 50.",
+    publishedAt: "2026-12-14",
+  },
+  {
     slug: "new-year-fitness-plan",
     title: "New Year Fitness Plan for Busy Parents: How to Start Strong and Still Be Training in March",
     excerpt: "Most New Year fitness plans are over by February. A coach with 15 years of experience and a dad of two shares a realistic 4-week plan for busy parents: 3 short workouts a week, simple food rules and how to survive the weeks that go wrong.",

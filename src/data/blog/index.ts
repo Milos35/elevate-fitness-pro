@@ -1,3 +1,4 @@
+import { howToLoseWeightAfter50Post } from "./how-to-lose-weight-after-50";
 import { fullBodyDumbbellWorkoutAtHomePost } from "./full-body-dumbbell-workout-at-home";
 import { bestSportsForKidsPost } from "./best-sports-for-kids";
 import { newYearFitnessPlanPost } from "./new-year-fitness-plan";
@@ -58,6 +59,7 @@ import type { BlogBlock, BlogPost } from "./types";
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  howToLoseWeightAfter50Post,
   newYearFitnessPlanPost,
   fullBodyDumbbellWorkoutAtHomePost,
   bestSportsForKidsPost,
