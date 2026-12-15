@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "high-protein-dinner-ideas",
+    title: "High Protein Dinner Ideas for Busy Families: 10 Easy Meals Everyone Will Eat",
+    excerpt: "One dinner for the whole family, with enough protein for you. A coach and dad of two shares 10 high protein dinner ideas in about 30 minutes, vegetarian options, a simple plate rule with no calorie counting and the dinner mistakes busy parents make.",
+    publishedAt: "2026-12-15",
+  },
+  {
     slug: "how-to-lose-weight-after-50",
     title: "How to Lose Weight After 50: A Coach's Simple Plan That Protects Your Muscle",
     excerpt: "How to lose weight after 50 without crash diets or endless cardio: why it feels harder, the 3 short strength workouts a week that matter most, protein in every meal, and a real client who went from 110 kg to 78 kg at almost 50.",
