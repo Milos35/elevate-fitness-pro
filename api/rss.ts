@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "always-tired-after-40",
+    title: "Always Tired After 40? A Coach's Simple Plan to Get Your Energy Back",
+    excerpt: "Always tired after 40, even when you sleep? A coach and dad of two explains the real energy drains for busy parents, and a simple plan with 22-minute workouts, protein, sleep and caffeine timing to feel like yourself again.",
+    publishedAt: "2026-12-16",
+  },
+  {
     slug: "high-protein-dinner-ideas",
     title: "High Protein Dinner Ideas for Busy Families: 10 Easy Meals Everyone Will Eat",
     excerpt: "One dinner for the whole family, with enough protein for you. A coach and dad of two shares 10 high protein dinner ideas in about 30 minutes, vegetarian options, a simple plate rule with no calorie counting and the dinner mistakes busy parents make.",
