@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "is-online-personal-training-worth-it",
+    title: "Is Online Personal Training Worth It? An Honest Answer for Busy Parents Over 35",
+    excerpt: "Is online personal training worth it, or just a PDF and a group chat? A coach with 15 years of experience explains who gets results online, who doesn't, and the 7 things to check before you pay any online coach.",
+    publishedAt: "2026-12-18",
+  },
+  {
     slug: "always-tired-after-40",
     title: "Always Tired After 40? A Coach's Simple Plan to Get Your Energy Back",
     excerpt: "Always tired after 40, even when you sleep? A coach and dad of two explains the real energy drains for busy parents, and a simple plan with 22-minute workouts, protein, sleep and caffeine timing to feel like yourself again.",
