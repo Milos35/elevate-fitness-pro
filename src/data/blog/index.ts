@@ -1,3 +1,4 @@
+import { howToGetKidsToExercisePost } from "./how-to-get-kids-to-exercise";
 import { isOnlinePersonalTrainingWorthItPost } from "./is-online-personal-training-worth-it";
 import { alwaysTiredAfter40Post } from "./always-tired-after-40";
 import { highProteinDinnerIdeasPost } from "./high-protein-dinner-ideas";
@@ -62,6 +63,7 @@ import type { BlogBlock, BlogPost } from "./types";
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  howToGetKidsToExercisePost,
   isOnlinePersonalTrainingWorthItPost,
   alwaysTiredAfter40Post,
   highProteinDinnerIdeasPost,

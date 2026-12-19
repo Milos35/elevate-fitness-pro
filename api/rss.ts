@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "how-to-get-kids-to-exercise",
+    title: "How to Get Kids to Exercise: A Coach Dad's Guide for Ages 8 to 12",
+    excerpt: "Your 10 year old would rather sit with a screen than move? A coach and dad of two shares how to get kids to exercise without nagging: what works at 8 to 12, a simple weekly plan, and how to get them moving in Dubai and anywhere else.",
+    publishedAt: "2026-12-19",
+  },
+  {
     slug: "is-online-personal-training-worth-it",
     title: "Is Online Personal Training Worth It? An Honest Answer for Busy Parents Over 35",
     excerpt: "Is online personal training worth it, or just a PDF and a group chat? A coach with 15 years of experience explains who gets results online, who doesn't, and the 7 things to check before you pay any online coach.",
