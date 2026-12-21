@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "workout-for-busy-moms",
+    title: "Workout for Busy Moms: A 22-Minute Home Plan That Fits Real Life",
+    excerpt: "No time, no gym, no energy? A coach and dad of two shares a workout for busy moms that fits real life: a 22-minute home strength circuit, a simple weekly schedule, and how to find the time when everyone needs you.",
+    publishedAt: "2026-12-21",
+  },
+  {
     slug: "progressive-overload-for-beginners",
     title: "Progressive Overload for Beginners: How to Keep Getting Stronger With 3 Workouts a Week",
     excerpt: "Same dumbbells, same 3 sets of 10, same body? A coach with 15 years of experience explains progressive overload for beginners: the 4 simple ways to do it, double progression, and an 8-week plan for 3 short workouts a week.",
