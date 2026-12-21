@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "progressive-overload-for-beginners",
+    title: "Progressive Overload for Beginners: How to Keep Getting Stronger With 3 Workouts a Week",
+    excerpt: "Same dumbbells, same 3 sets of 10, same body? A coach with 15 years of experience explains progressive overload for beginners: the 4 simple ways to do it, double progression, and an 8-week plan for 3 short workouts a week.",
+    publishedAt: "2026-12-20",
+  },
+  {
     slug: "how-to-get-kids-to-exercise",
     title: "How to Get Kids to Exercise: A Coach Dad's Guide for Ages 8 to 12",
     excerpt: "Your 10 year old would rather sit with a screen than move? A coach and dad of two shares how to get kids to exercise without nagging: what works at 8 to 12, a simple weekly plan, and how to get them moving in Dubai and anywhere else.",
