@@ -18,6 +18,7 @@ import { CALENDLY_FREE_CALL_URL } from "@/lib/pricing";
 import { usePublishedHomepageCms } from "@/hooks/usePublishedHomepageCms";
 import { resolveHomepageTiers } from "@/lib/homepageCms";
 import { NewYearOfferCard } from "@/components/NewYearOfferCard";
+import { GuaranteeCard } from "@/components/GuaranteeCard";
 import { useAppLocale } from "@/hooks/useAppLocale";
 import { GoogleReviews } from "@/components/GoogleReviews";
 
@@ -271,6 +272,7 @@ const PricingPage = () => {
           </div>
         </div>
 
+        <GuaranteeCard className="mt-12" showCta={false} />
         <GoogleReviews className="container mx-auto mt-12 max-w-4xl" />
 
         <div className="container mx-auto mt-12 max-w-md text-center">

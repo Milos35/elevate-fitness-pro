@@ -15,6 +15,7 @@ const CoachingApplyPage = lazyRoute(() => import("@/pages/CoachingApplyPage"));
 const BlogIndexPage = lazyRoute(() => import("@/pages/BlogIndexPage"));
 const BlogPostPage = lazyRoute(() => import("@/pages/BlogPostPage"));
 const StartPage = lazyRoute(() => import("@/pages/StartPage"));
+const QuizPage = lazyRoute(() => import("@/pages/QuizPage"));
 
 function Lazy({ children }: { children: ReactNode }) {
   return <Suspense fallback={<RoutePageFallback />}>{children}</Suspense>;
@@ -90,6 +91,14 @@ export function publicRouteElements() {
         element={
           <Lazy>
             <StartPage />
+          </Lazy>
+        }
+      />
+      <Route
+        path="quiz"
+        element={
+          <Lazy>
+            <QuizPage />
           </Lazy>
         }
       />

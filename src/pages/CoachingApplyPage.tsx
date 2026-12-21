@@ -1,7 +1,7 @@
 import { useMemo, useState, type FormEvent } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { ArrowLeft, ArrowRight, Check, Loader2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, Loader2, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -15,6 +15,7 @@ import { parseCoachingPlanParam } from "@/lib/coachingPlan";
 import { trackLead } from "@/lib/metaPixel";
 import { CALENDLY_FREE_CALL_URL } from "@/lib/pricing";
 import { NEW_YEAR_PROMO, isNewYearPromoActive } from "@/lib/promo";
+import { GUARANTEE } from "@/lib/guarantee";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { cn } from "@/lib/utils";
@@ -152,6 +153,16 @@ export default function CoachingApplyPage() {
             {content.heading.title} <span className="text-primary">{content.heading.titleHighlight}</span>
           </h1>
           <p className="mt-4 max-w-lg text-pretty text-[1.05rem] leading-relaxed text-muted-foreground">{content.heading.body}</p>
+          <div className="mt-6 max-w-lg rounded-2xl border border-primary/40 bg-primary/[0.08] p-5">
+            <p className="flex items-center gap-2 text-sm font-bold text-foreground">
+              <ShieldCheck className="h-4 w-4 shrink-0 text-primary" aria-hidden />
+              {GUARANTEE.title}
+            </p>
+            <p className="mt-1.5 text-sm text-muted-foreground">{GUARANTEE.body}</p>
+            <p className="mt-1.5 text-xs font-semibold text-foreground">
+              {GUARANTEE.newClientsPerMonth} new coaching clients a month.
+            </p>
+          </div>
           {coachingPlanDisplay ? (
             <div
               className={cn(

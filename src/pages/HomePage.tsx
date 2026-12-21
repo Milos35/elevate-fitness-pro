@@ -15,6 +15,7 @@ import { HOME_SOCIAL } from "@/seo/siteMeta";
 import { HandbooksLeadSection } from "@/components/HandbooksLeadSection";
 import { AppShowcaseSection } from "@/components/AppShowcaseSection";
 import { NewYearOfferCard } from "@/components/NewYearOfferCard";
+import { GuaranteeCard } from "@/components/GuaranteeCard";
 import { TransformationsGallery } from "@/components/TransformationsGallery";
 import { GoogleReviews } from "@/components/GoogleReviews";
 import { GOOGLE_REVIEWS } from "@/data/googleReviews";
@@ -571,6 +572,8 @@ const HomePage = () => {
           </div>
         </div>
       </section>
+
+      <GuaranteeCard className="py-12" />
 
       <HomeBlogSection />
 
