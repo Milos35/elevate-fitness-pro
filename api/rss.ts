@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "high-protein-snacks-for-weight-loss",
+    title: "High Protein Snacks for Weight Loss: 15 Easy Ideas for Busy Parents",
+    excerpt: "Hungry at 4pm and raiding the kids' snack drawer? A coach and dad of two shares 15 high protein snacks for weight loss that take under 5 minutes, a simple snack rule, and how to snack without counting calories.",
+    publishedAt: "2026-12-22",
+  },
+  {
     slug: "workout-for-busy-moms",
     title: "Workout for Busy Moms: A 22-Minute Home Plan That Fits Real Life",
     excerpt: "No time, no gym, no energy? A coach and dad of two shares a workout for busy moms that fits real life: a 22-minute home strength circuit, a simple weekly schedule, and how to find the time when everyone needs you.",
