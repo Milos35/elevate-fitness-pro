@@ -1,3 +1,4 @@
+import { ramadanWorkoutPlanPost } from "./ramadan-workout-plan";
 import { highProteinSnacksForWeightLossPost } from "./high-protein-snacks-for-weight-loss";
 import { workoutForBusyMomsPost } from "./workout-for-busy-moms";
 import { progressiveOverloadForBeginnersPost } from "./progressive-overload-for-beginners";
@@ -66,6 +67,7 @@ import type { BlogBlock, BlogPost } from "./types";
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  ramadanWorkoutPlanPost,
   highProteinSnacksForWeightLossPost,
   workoutForBusyMomsPost,
   progressiveOverloadForBeginnersPost,

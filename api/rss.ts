@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "ramadan-workout-plan",
+    title: "Ramadan Workout Plan: How to Keep Your Strength While Fasting in Dubai",
+    excerpt: "Fasting this Ramadan and worried you'll lose your progress? A Dubai coach shares a simple Ramadan workout plan: the best time to train, a 22-minute session for 3 days a week, and what to eat at iftar and suhoor.",
+    publishedAt: "2026-12-23",
+  },
+  {
     slug: "high-protein-snacks-for-weight-loss",
     title: "High Protein Snacks for Weight Loss: 15 Easy Ideas for Busy Parents",
     excerpt: "Hungry at 4pm and raiding the kids' snack drawer? A coach and dad of two shares 15 high protein snacks for weight loss that take under 5 minutes, a simple snack rule, and how to snack without counting calories.",
