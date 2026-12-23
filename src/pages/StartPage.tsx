@@ -1,11 +1,12 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Dumbbell, PhoneCall, Pill, Salad, TrendingDown } from "lucide-react";
+import { ArrowRight, Dumbbell, PhoneCall, Pill, Salad, ShieldCheck, Sparkles, TrendingDown } from "lucide-react";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { Button } from "@/components/ui/button";
 import { CALENDLY_FREE_CALL_URL } from "@/lib/pricing";
 import { trackLead } from "@/lib/metaPixel";
 import { useAppLocale } from "@/hooks/useAppLocale";
 import { GoogleReviews } from "@/components/GoogleReviews";
+import { GUARANTEE } from "@/lib/guarantee";
 
 /** The same free guides ManyChat sends for the comment keywords RESET / EAT / FUEL. */
 const FREE_GUIDES = [
@@ -74,6 +75,19 @@ export default function StartPage() {
           </p>
         </div>
 
+        <Link
+          to={to("/quiz")}
+          onClick={() => trackLead("Start page quiz click")}
+          className="mt-6 flex items-center gap-4 rounded-2xl bg-primary p-4 text-primary-foreground transition-opacity hover:opacity-90"
+        >
+          <Sparkles className="h-7 w-7 shrink-0" aria-hidden />
+          <span className="min-w-0 flex-1">
+            <span className="block font-bold">Find your 22-minute plan</span>
+            <span className="block text-xs opacity-80">5 quick questions, free, takes one minute</span>
+          </span>
+          <ArrowRight className="icon-directional h-4 w-4 shrink-0" aria-hidden />
+        </Link>
+
         <h2 className="mt-9 text-xs font-bold uppercase tracking-[0.2em] text-primary">Free guides</h2>
         <div className="mt-3 flex flex-col gap-3">
           {FREE_GUIDES.map((g) => (
@@ -98,6 +112,14 @@ export default function StartPage() {
         <GoogleReviews className="mt-9" limit={2} />
 
         <h2 className="mt-9 text-xs font-bold uppercase tracking-[0.2em] text-primary">Work with me</h2>
+        <div className="mt-3 rounded-2xl border border-primary/40 bg-primary/10 p-4">
+          <p className="flex items-center gap-2 text-sm font-bold">
+            <ShieldCheck className="h-4 w-4 shrink-0 text-primary" aria-hidden />
+            {GUARANTEE.title}
+          </p>
+          <p className="mt-1 text-xs text-white/70">{GUARANTEE.body}</p>
+          <p className="mt-1 text-xs text-white/60">{GUARANTEE.newClientsPerMonth} new coaching clients a month.</p>
+        </div>
         <div className="mt-3 flex flex-col gap-3">
           <Button asChild className="h-14 rounded-2xl bg-primary text-base font-bold text-primary-foreground hover:bg-primary/90">
             <Link to={to("/pricing")}>
