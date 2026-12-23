@@ -130,6 +130,19 @@ export function getPrerenderPages(): PrerenderPage[] {
       }),
     );
 
+    add(
+      "/quiz",
+      locale,
+      buildPageHead({
+        title: "Find your 22-minute workout plan (free quiz) | Busy Strong 90",
+        description:
+          "5 quick questions and Coach Milos tells you which 22-minute plan fits your week, your age and your goal. Free, takes one minute.",
+        path: "/quiz",
+        locale,
+        locales: ["en"],
+      }),
+    );
+
     const blogMeta = (resources[locale].blog as { posts?: Record<string, BlogLocaleMeta> }).posts ?? {};
     for (const post of blogPosts) {
       const meta = blogMeta[post.slug] ?? {};
