@@ -275,6 +275,34 @@ const HomePage = () => {
       {/* Real client before/after photos right after the numbers: proof before the pitch */}
       <TransformationsGallery />
 
+      {/* Testimonials — client videos right after the before/after photos, then the guarantee: all proof together, before the pitch */}
+      <section className="section-padding border-t border-border/60 bg-card/30">
+        <div className="container mx-auto max-w-[1100px] px-6">
+          <p className="text-center text-xs font-semibold uppercase tracking-widest text-primary">{testimonialsHeaders.eyebrow}</p>
+          <h2 className="font-display mt-2 text-balance text-center text-[clamp(2rem,5vw,3rem)] text-foreground">
+            {testimonialsHeaders.headline} <span className="text-primary">{testimonialsHeaders.headlineHighlight}</span>
+          </h2>
+          <p className="mx-auto mt-2 max-w-[560px] text-center text-pretty text-muted-foreground">{testimonialsHeaders.subhead}</p>
+          {/* Sticky stack: cards stick near the top and later ones slide up over them — two per row on md+, one at a time on mobile.
+              Each row sticks 16px lower than the one before so the stacked edges stay visible. */}
+          <div className="mt-12 grid grid-cols-1 justify-items-center gap-y-[12svh] md:grid-cols-2 md:gap-x-6">
+            {testimonialVideos.map((item, i) => (
+              <div
+                key={item.id}
+                className="sticky top-[calc(max(6rem,13svh)+var(--row-m)*16px)] md:top-[calc(max(6rem,13svh)+var(--row-d)*16px)] md:even:justify-self-start md:odd:justify-self-end"
+                style={{ "--row-m": i, "--row-d": Math.floor(i / 2) } as CSSProperties}
+              >
+                <TestimonialVideoCard testimonial={item} />
+              </div>
+            ))}
+            {/* Scroll room so the last row stays stacked on top for a moment before the section scrolls away */}
+            <div className="col-span-full h-[25svh]" aria-hidden />
+          </div>
+        </div>
+      </section>
+
+      <GuaranteeCard className="py-12" />
+
       {GOOGLE_REVIEWS.length > 0 && (
         <div className="bg-[#070707] px-6 py-14 md:py-20">
           <GoogleReviews className="container mx-auto max-w-[1100px]" />
@@ -555,34 +583,6 @@ const HomePage = () => {
           </div>
         </div>
       </section>
-
-      {/* Testimonials */}
-      <section className="section-padding border-t border-border/60 bg-card/30">
-        <div className="container mx-auto max-w-[1100px] px-6">
-          <p className="text-center text-xs font-semibold uppercase tracking-widest text-primary">{testimonialsHeaders.eyebrow}</p>
-          <h2 className="font-display mt-2 text-balance text-center text-[clamp(2rem,5vw,3rem)] text-foreground">
-            {testimonialsHeaders.headline} <span className="text-primary">{testimonialsHeaders.headlineHighlight}</span>
-          </h2>
-          <p className="mx-auto mt-2 max-w-[560px] text-center text-pretty text-muted-foreground">{testimonialsHeaders.subhead}</p>
-          {/* Sticky stack: cards stick near the top and later ones slide up over them — two per row on md+, one at a time on mobile.
-              Each row sticks 16px lower than the one before so the stacked edges stay visible. */}
-          <div className="mt-12 grid grid-cols-1 justify-items-center gap-y-[12svh] md:grid-cols-2 md:gap-x-6">
-            {testimonialVideos.map((item, i) => (
-              <div
-                key={item.id}
-                className="sticky top-[calc(max(6rem,13svh)+var(--row-m)*16px)] md:top-[calc(max(6rem,13svh)+var(--row-d)*16px)] md:even:justify-self-start md:odd:justify-self-end"
-                style={{ "--row-m": i, "--row-d": Math.floor(i / 2) } as CSSProperties}
-              >
-                <TestimonialVideoCard testimonial={item} />
-              </div>
-            ))}
-            {/* Scroll room so the last row stays stacked on top for a moment before the section scrolls away */}
-            <div className="col-span-full h-[25svh]" aria-hidden />
-          </div>
-        </div>
-      </section>
-
-      <GuaranteeCard className="py-12" />
 
       <HomeBlogSection />
 
