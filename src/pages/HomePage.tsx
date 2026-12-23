@@ -214,6 +214,15 @@ const HomePage = () => {
                 </a>
               </Button>
             </div>
+            {/* Free quiz in the first screen: low-commitment step for visitors not ready to buy or book */}
+            <Link
+              data-hero-reveal
+              to={to("/quiz")}
+              className="group mt-[1em] flex w-fit items-center gap-[0.4em] text-[0.95em] font-semibold text-white/85 underline decoration-primary/60 underline-offset-4 transition-colors hover:text-primary"
+            >
+              Not sure where to start? Take the free 60-second quiz
+              <ArrowRight className="icon-directional !h-[1em] !w-[1em] transition-transform group-hover:translate-x-0.5" />
+            </Link>
             {/* Proof in the first screen: one real client result (no photos, client's wish) */}
             <div
               data-hero-reveal
