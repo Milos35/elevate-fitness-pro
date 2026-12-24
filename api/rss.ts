@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "core-workout-for-men-over-40",
+    title: "Core Workout for Men Over 40: 6 Moves That Beat Crunches",
+    excerpt: "Still doing 100 crunches a night? A coach with 15 years of experience shares a core workout for men over 40: 6 simple moves you can do at home in about 10 minutes, how often to train your core, and the mistakes that waste your time.",
+    publishedAt: "2026-12-24",
+  },
+  {
     slug: "ramadan-workout-plan",
     title: "Ramadan Workout Plan: How to Keep Your Strength While Fasting in Dubai",
     excerpt: "Fasting this Ramadan and worried you'll lose your progress? A Dubai coach shares a simple Ramadan workout plan: the best time to train, a 22-minute session for 3 days a week, and what to eat at iftar and suhoor.",
