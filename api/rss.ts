@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "push-ups-for-men-over-40",
+    title: "Push-Ups for Men Over 40: How Many You Should Do and How to Get Better",
+    excerpt: "How many push-ups should a man over 40 be able to do? A coach with 15 years of experience explains what a good number looks like, how to test yourself, perfect form, and a simple 3-day push-up progression you can do at home.",
+    publishedAt: "2026-12-25",
+  },
+  {
     slug: "core-workout-for-men-over-40",
     title: "Core Workout for Men Over 40: 6 Moves That Beat Crunches",
     excerpt: "Still doing 100 crunches a night? A coach with 15 years of experience shares a core workout for men over 40: 6 simple moves you can do at home in about 10 minutes, how often to train your core, and the mistakes that waste your time.",
