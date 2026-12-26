@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "how-much-exercise-do-teenagers-need",
+    title: "How Much Exercise Do Teenagers Need? A Coach Dad's Guide for Ages 13 to 17",
+    excerpt: "How much exercise do teenagers need each day, and what actually counts? A coach and dad of two explains the 60-minute guideline in plain words, a realistic weekly plan for busy teens in Dubai and beyond, and a 20-minute home workout you can do together.",
+    publishedAt: "2026-12-26",
+  },
+  {
     slug: "push-ups-for-men-over-40",
     title: "Push-Ups for Men Over 40: How Many You Should Do and How to Get Better",
     excerpt: "How many push-ups should a man over 40 be able to do? A coach with 15 years of experience explains what a good number looks like, how to test yourself, perfect form, and a simple 3-day push-up progression you can do at home.",

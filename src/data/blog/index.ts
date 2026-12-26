@@ -1,3 +1,4 @@
+import { howMuchExerciseDoTeenagersNeedPost } from "./how-much-exercise-do-teenagers-need";
 import { pushUpsForMenOver40Post } from "./push-ups-for-men-over-40";
 import { coreWorkoutForMenOver40Post } from "./core-workout-for-men-over-40";
 import { ramadanWorkoutPlanPost } from "./ramadan-workout-plan";
@@ -69,6 +70,7 @@ import type { BlogBlock, BlogPost } from "./types";
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  howMuchExerciseDoTeenagersNeedPost,
   pushUpsForMenOver40Post,
   coreWorkoutForMenOver40Post,
   ramadanWorkoutPlanPost,
