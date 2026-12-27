@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "how-long-to-see-results-from-working-out",
+    title: "How Long Does It Take to See Results From Working Out? A Coach's Honest Timeline",
+    excerpt: "How long does it take to see results from working out when you're over 35, busy and short on time? A coach with 15 years of experience gives an honest week-by-week timeline for strength, energy, fat loss and muscle, plus the habits that speed it up.",
+    publishedAt: "2026-12-27",
+  },
+  {
     slug: "how-much-exercise-do-teenagers-need",
     title: "How Much Exercise Do Teenagers Need? A Coach Dad's Guide for Ages 13 to 17",
     excerpt: "How much exercise do teenagers need each day, and what actually counts? A coach and dad of two explains the 60-minute guideline in plain words, a realistic weekly plan for busy teens in Dubai and beyond, and a 20-minute home workout you can do together.",
