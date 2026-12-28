@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "personal-trainer-at-home-dubai",
+    title: "Personal Trainer at Home in Dubai: What to Expect and How to Choose the Right One",
+    excerpt: "Thinking about a personal trainer at home in Dubai? A coach with 15 years of experience in the UAE explains how in-home sessions work, what space and equipment you really need, how to compare home, gym and online coaching, and the questions to ask before you pay for a package.",
+    publishedAt: "2026-12-28",
+  },
+  {
     slug: "how-long-to-see-results-from-working-out",
     title: "How Long Does It Take to See Results From Working Out? A Coach's Honest Timeline",
     excerpt: "How long does it take to see results from working out when you're over 35, busy and short on time? A coach with 15 years of experience gives an honest week-by-week timeline for strength, energy, fat loss and muscle, plus the habits that speed it up.",

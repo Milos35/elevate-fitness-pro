@@ -1,3 +1,4 @@
+import { personalTrainerAtHomeDubaiPost } from "./personal-trainer-at-home-dubai";
 import { howLongToSeeResultsFromWorkingOutPost } from "./how-long-to-see-results-from-working-out";
 import { howMuchExerciseDoTeenagersNeedPost } from "./how-much-exercise-do-teenagers-need";
 import { pushUpsForMenOver40Post } from "./push-ups-for-men-over-40";
@@ -71,6 +72,7 @@ import type { BlogBlock, BlogPost } from "./types";
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  personalTrainerAtHomeDubaiPost,
   howLongToSeeResultsFromWorkingOutPost,
   howMuchExerciseDoTeenagersNeedPost,
   pushUpsForMenOver40Post,
