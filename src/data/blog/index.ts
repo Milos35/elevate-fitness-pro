@@ -1,3 +1,4 @@
+import { howManyDaysAWeekShouldIWorkOutPost } from "./how-many-days-a-week-should-i-work-out";
 import { personalTrainerAtHomeDubaiPost } from "./personal-trainer-at-home-dubai";
 import { howLongToSeeResultsFromWorkingOutPost } from "./how-long-to-see-results-from-working-out";
 import { howMuchExerciseDoTeenagersNeedPost } from "./how-much-exercise-do-teenagers-need";
@@ -72,6 +73,7 @@ import type { BlogBlock, BlogPost } from "./types";
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  howManyDaysAWeekShouldIWorkOutPost,
   personalTrainerAtHomeDubaiPost,
   howLongToSeeResultsFromWorkingOutPost,
   howMuchExerciseDoTeenagersNeedPost,

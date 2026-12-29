@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "how-many-days-a-week-should-i-work-out",
+    title: "How Many Days a Week Should I Work Out? A Coach's Honest Answer for Busy People",
+    excerpt: "How many days a week should you work out if you have a job, a family and very little time? A coach with 15 years of experience explains what the guidelines say, why 3 strength days is the sweet spot for most busy people, and sample weekly schedules you can start in January.",
+    publishedAt: "2026-12-29",
+  },
+  {
     slug: "personal-trainer-at-home-dubai",
     title: "Personal Trainer at Home in Dubai: What to Expect and How to Choose the Right One",
     excerpt: "Thinking about a personal trainer at home in Dubai? A coach with 15 years of experience in the UAE explains how in-home sessions work, what space and equipment you really need, how to compare home, gym and online coaching, and the questions to ask before you pay for a package.",
