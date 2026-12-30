@@ -52,6 +52,18 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "high-protein-lunch-ideas-for-work",
+    title: "High Protein Lunch Ideas for Work: 15 Easy Lunches for Busy People (No Calorie Counting)",
+    excerpt: "High protein lunch ideas for work that busy people can actually pack: a simple hand-portion rule, 15 easy meal prep, no-cook and office lunches, and smart delivery and business lunch tips from a Dubai coach with 15 years of experience.",
+    publishedAt: "2026-12-30",
+  },
+  {
+    slug: "muscle-loss-after-40",
+    title: "Muscle Loss After 40: How to Stop It (and Build Muscle Back) With 3 Short Workouts a Week",
+    excerpt: "Muscle loss after 40 happens quietly, but it is mostly habits, not fate. A coach with 15 years of experience explains why muscle fades, the early signs to watch for, and the 4 habits that stop the slide and build muscle back with 3 short workouts a week.",
+    publishedAt: "2026-12-29",
+  },
+  {
     slug: "how-many-days-a-week-should-i-work-out",
     title: "How Many Days a Week Should I Work Out? A Coach's Honest Answer for Busy People",
     excerpt: "How many days a week should you work out if you have a job, a family and very little time? A coach with 15 years of experience explains what the guidelines say, why 3 strength days is the sweet spot for most busy people, and sample weekly schedules you can start in January.",

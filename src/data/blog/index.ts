@@ -1,3 +1,5 @@
+import { highProteinLunchIdeasForWorkPost } from "./high-protein-lunch-ideas-for-work";
+import { muscleLossAfter40Post } from "./muscle-loss-after-40";
 import { howManyDaysAWeekShouldIWorkOutPost } from "./how-many-days-a-week-should-i-work-out";
 import { personalTrainerAtHomeDubaiPost } from "./personal-trainer-at-home-dubai";
 import { howLongToSeeResultsFromWorkingOutPost } from "./how-long-to-see-results-from-working-out";
@@ -73,6 +75,8 @@ import type { BlogBlock, BlogPost } from "./types";
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  highProteinLunchIdeasForWorkPost,
+  muscleLossAfter40Post,
   howManyDaysAWeekShouldIWorkOutPost,
   personalTrainerAtHomeDubaiPost,
   howLongToSeeResultsFromWorkingOutPost,
