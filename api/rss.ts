@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "posture-exercises-for-desk-workers",
+    title: "Posture Exercises for Desk Workers: 5 Desk Moves and a 22-Minute Strength Plan",
+    excerpt: "Posture exercises for desk workers that take minutes a day: 5 desk moves for your neck, shoulders, back and hips, plus the 22-minute strength routine that makes good posture stick. From a Dubai coach with 15 years of experience with busy professionals.",
+    publishedAt: "2026-12-31",
+  },
+  {
     slug: "high-protein-lunch-ideas-for-work",
     title: "High Protein Lunch Ideas for Work: 15 Easy Lunches for Busy People (No Calorie Counting)",
     excerpt: "High protein lunch ideas for work that busy people can actually pack: a simple hand-portion rule, 15 easy meal prep, no-cook and office lunches, and smart delivery and business lunch tips from a Dubai coach with 15 years of experience.",

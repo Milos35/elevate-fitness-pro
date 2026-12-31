@@ -1,3 +1,4 @@
+import { postureExercisesForDeskWorkersPost } from "./posture-exercises-for-desk-workers";
 import { highProteinLunchIdeasForWorkPost } from "./high-protein-lunch-ideas-for-work";
 import { muscleLossAfter40Post } from "./muscle-loss-after-40";
 import { howManyDaysAWeekShouldIWorkOutPost } from "./how-many-days-a-week-should-i-work-out";
@@ -75,6 +76,7 @@ import type { BlogBlock, BlogPost } from "./types";
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  postureExercisesForDeskWorkersPost,
   highProteinLunchIdeasForWorkPost,
   muscleLossAfter40Post,
   howManyDaysAWeekShouldIWorkOutPost,
