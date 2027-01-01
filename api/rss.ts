@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "do-fat-burners-work",
+    title: "Do Fat Burners Work? A Coach's Honest Answer (and 5 Supplements Worth Your Money)",
+    excerpt: "Do fat burners work? A coach with 15 years of experience explains what is really inside most fat burners, the safety risks nobody puts on the tub, the 5 supplements that actually have evidence, and what really burns fat for busy people.",
+    publishedAt: "2027-01-01",
+  },
+  {
     slug: "posture-exercises-for-desk-workers",
     title: "Posture Exercises for Desk Workers: 5 Desk Moves and a 22-Minute Strength Plan",
     excerpt: "Posture exercises for desk workers that take minutes a day: 5 desk moves for your neck, shoulders, back and hips, plus the 22-minute strength routine that makes good posture stick. From a Dubai coach with 15 years of experience with busy professionals.",
