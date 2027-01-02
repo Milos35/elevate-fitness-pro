@@ -1,3 +1,4 @@
+import { grossMotorSkillsActivitiesForKidsPost } from "./gross-motor-skills-activities-for-kids";
 import { doFatBurnersWorkPost } from "./do-fat-burners-work";
 import { postureExercisesForDeskWorkersPost } from "./posture-exercises-for-desk-workers";
 import { highProteinLunchIdeasForWorkPost } from "./high-protein-lunch-ideas-for-work";
@@ -77,6 +78,7 @@ import type { BlogBlock, BlogPost } from "./types";
 export type { BlogBlock, BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
+  grossMotorSkillsActivitiesForKidsPost,
   doFatBurnersWorkPost,
   postureExercisesForDeskWorkersPost,
   highProteinLunchIdeasForWorkPost,

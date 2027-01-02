@@ -52,6 +52,12 @@ const builtinPosts: Post[] = [
 // Newest first; add each new auto-published article here too.
 const autoPosts: Post[] = [
   {
+    slug: "gross-motor-skills-activities-for-kids",
+    title: "Gross Motor Skills Activities for Kids: A Coach Dad's Guide for Ages 4 to 7",
+    excerpt: "Running, jumping, balancing, throwing and catching are the building blocks of every sport your child will ever play. A coach and dad of two shares simple gross motor skills activities for kids aged 4 to 7, a 15-minute play session you can do at home in Dubai or anywhere, and how to join in yourself.",
+    publishedAt: "2027-01-02",
+  },
+  {
     slug: "do-fat-burners-work",
     title: "Do Fat Burners Work? A Coach's Honest Answer (and 5 Supplements Worth Your Money)",
     excerpt: "Do fat burners work? A coach with 15 years of experience explains what is really inside most fat burners, the safety risks nobody puts on the tub, the 5 supplements that actually have evidence, and what really burns fat for busy people.",
